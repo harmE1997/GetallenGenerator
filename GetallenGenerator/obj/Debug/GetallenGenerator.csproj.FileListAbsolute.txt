@@ -27,3 +27,13 @@ C:\Users\Administrator\Documents\Small Own Software\GetallenGenerator\GetallenGe
 C:\Users\Administrator\Documents\Small Own Software\GetallenGenerator\GetallenGenerator\obj\Debug\GetallenGenerator.csproj.CoreCompileInputs.cache
 C:\Users\Administrator\Documents\Small Own Software\GetallenGenerator\GetallenGenerator\obj\Debug\GetallenGenerator.exe
 C:\Users\Administrator\Documents\Small Own Software\GetallenGenerator\GetallenGenerator\obj\Debug\GetallenGenerator.pdb
+C:\Users\Harm\Documents\Github\GetallenGenerator\GetallenGenerator\bin\Debug\GetallenGenerator.exe.config
+C:\Users\Harm\Documents\Github\GetallenGenerator\GetallenGenerator\bin\Debug\GetallenGenerator.exe
+C:\Users\Harm\Documents\Github\GetallenGenerator\GetallenGenerator\bin\Debug\GetallenGenerator.pdb
+C:\Users\Harm\Documents\Github\GetallenGenerator\GetallenGenerator\obj\Debug\GetallenGenerator.csproj.AssemblyReference.cache
+C:\Users\Harm\Documents\Github\GetallenGenerator\GetallenGenerator\obj\Debug\GetallenGenerator.Form1.resources
+C:\Users\Harm\Documents\Github\GetallenGenerator\GetallenGenerator\obj\Debug\GetallenGenerator.Properties.Resources.resources
+C:\Users\Harm\Documents\Github\GetallenGenerator\GetallenGenerator\obj\Debug\GetallenGenerator.csproj.GenerateResource.cache
+C:\Users\Harm\Documents\Github\GetallenGenerator\GetallenGenerator\obj\Debug\GetallenGenerator.csproj.CoreCompileInputs.cache
+C:\Users\Harm\Documents\Github\GetallenGenerator\GetallenGenerator\obj\Debug\GetallenGenerator.exe
+C:\Users\Harm\Documents\Github\GetallenGenerator\GetallenGenerator\obj\Debug\GetallenGenerator.pdb

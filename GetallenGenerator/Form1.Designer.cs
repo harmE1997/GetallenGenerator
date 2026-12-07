@@ -96,7 +96,7 @@
             this.nudmax.Location = new System.Drawing.Point(144, 52);
             this.nudmax.Margin = new System.Windows.Forms.Padding(4);
             this.nudmax.Maximum = new decimal(new int[] {
-            1000,
+            9999,
             0,
             0,
             0});
@@ -179,7 +179,7 @@
             this.cbDoubles.AutoSize = true;
             this.cbDoubles.Location = new System.Drawing.Point(13, 128);
             this.cbDoubles.Name = "cbDoubles";
-            this.cbDoubles.Size = new System.Drawing.Size(201, 21);
+            this.cbDoubles.Size = new System.Drawing.Size(193, 20);
             this.cbDoubles.TabIndex = 17;
             this.cbDoubles.Text = "Dubbele getallen Toestaan";
             this.cbDoubles.UseVisualStyleBackColor = true;
@@ -189,7 +189,7 @@
             this.cbSort.AutoSize = true;
             this.cbSort.Location = new System.Drawing.Point(222, 128);
             this.cbSort.Name = "cbSort";
-            this.cbSort.Size = new System.Drawing.Size(134, 21);
+            this.cbSort.Size = new System.Drawing.Size(126, 20);
             this.cbSort.TabIndex = 18;
             this.cbSort.Text = "Sorteer Getallen";
             this.cbSort.UseVisualStyleBackColor = true;
